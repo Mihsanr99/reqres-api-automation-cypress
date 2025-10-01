@@ -90,7 +90,7 @@ describe('ReqRes API Automation Testing', () => {
   it('TESTAPI06 -> GET - Should handle delayed response', () => {
     cy.request({
       method: 'GET',
-      url: `${baseUrl}/users?delay=3`,
+      url: `${baseUrl}/users?delay=4`,
       headers: {
         'x-api-key': apiKey
       },
@@ -99,7 +99,7 @@ describe('ReqRes API Automation Testing', () => {
       cy.logResponse(response);
       expect(response.status).to.eq(200);
       expect(response.body.data).to.be.an('array');
-      expect(response.duration).to.be.greaterThan(3000);
+      expect(response.duration).to.be.greaterThan(4000);
     });
   });
   // 7. GET - Verify Response Headers
