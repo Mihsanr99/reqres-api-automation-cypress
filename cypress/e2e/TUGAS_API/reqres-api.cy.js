@@ -3,7 +3,7 @@ describe('ReqRes API Automation Testing', () => {
   const apiKey = 'reqres-free-v1';
 
   // 1. GET - List Users
-  it('TESTAPI01 -> GET - Should fetch list of users successfully', () => {
+  it('TESTAPI01 -> GET - list of users successfully', () => {
     cy.request({
       method: 'GET',
       url: `${baseUrl}/users?page=2`,
@@ -21,7 +21,7 @@ describe('ReqRes API Automation Testing', () => {
   });
 
   // 2. GET - Single User
-  it('TESTAPI02 -> GET - Should fetch single user by ID', () => {
+  it('TESTAPI02 -> GET - single user by ID', () => {
     cy.request({
       method: 'GET',
       url: `${baseUrl}/users/2`,
@@ -38,7 +38,7 @@ describe('ReqRes API Automation Testing', () => {
     });
   });
   // 3. GET - Single User Not Found
-  it('TESTAPI03 -> GET - Should return 404 for non-existent user', () => {
+  it('TESTAPI03 -> GET - return 404 for non-existent user', () => {
     cy.request({
       method: 'GET',
       url: `${baseUrl}/users/23`,
@@ -87,7 +87,7 @@ describe('ReqRes API Automation Testing', () => {
     });
   });
   // 6. GET - Delayed Response
-  it('TESTAPI06 -> GET - Should handle delayed response', () => {
+  it('TESTAPI06 -> GET - handle delayed response', () => {
     cy.request({
       method: 'GET',
       url: `${baseUrl}/users?delay=4`,
